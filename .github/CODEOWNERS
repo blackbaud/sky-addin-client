@@ -1,0 +1,3 @@
+# Shared npm publish actions. Every change needs approval from this team.
+.github/workflows/npm-publish.yml @blackbaud/skyux-maintainers
+.github/CODEOWNERS @blackbaud/skyux-maintainers
