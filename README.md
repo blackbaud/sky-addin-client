@@ -27,7 +27,7 @@ var client = new BBSkyAddinClient.AddinClient({...});
 
 If you're not using a module loader or prefer to reference the file via CDN, you can load the file onto your page via `<script>` tag.
 
-If using NPM, add a reference to `dist/bundles/sky-addin-client.umd.js` or concatenate that file with the rest of your page's JavaScript.
+If using NPM, add a reference to `node_modules/@blackbaud/sky-addin-client/bundles/sky-addin-client.umd.js` or concatenate that file with the rest of your page's JavaScript.
 
 If using the SKY UX CDN, add a reference to `https://sky.blackbaudcdn.net/static/sky-addin-client/[VERSION]/sky-addin-client.umd.min.js`, where `[VERSION]` is the version you'd like to use.  Starting with version `1.0.15`, All versions published to NPM are also available through the CDN.  You can also reference the latest major version. Example versions:
 
